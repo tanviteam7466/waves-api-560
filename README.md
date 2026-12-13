@@ -69,3 +69,4 @@ The plugin runs at your host session rate and upsamples internally, so curve sha
 Waves API 560 is a plugin product from Waves Audio. API is a trademark of Automated Processes, Inc. This page is an independent quick-start guide and is not affiliated with or endorsed by Waves Audio or API.
 
 <!-- m:c5bcc83098 -->
+
